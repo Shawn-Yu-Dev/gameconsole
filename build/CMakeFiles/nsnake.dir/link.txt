@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/nsnake.dir/link.d CMakeFiles/nsnake.dir/src/nsnake.cpp.o -o /home/shawn/Projects/CC++/gameconsole/run/nsnake
