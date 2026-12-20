@@ -23,6 +23,8 @@ my_game_console/
 ├── CMakeLists.txt     # CMake 编译配置文件
 ├── run.sh             # 一键构建与编译脚本
 ├── main.py            # 游戏控制台 Python 核心启动脚本
+├── LICENSE            # MIT 许可证
+├── THIRD_PARTY.md     # 第三方代码致谢
 └── README.md          # 项目自述文件（本文件）
 ```
 
@@ -78,5 +80,15 @@ python3 main.py
 
 ## 📄 开源许可证
 
-本项目基于 **MIT License** 许可证开源，详情请参阅 [LICENSE](LICENSE) 文件。
+本项目基于 **MIT License** 开源，详情请参阅 [LICENSE](LICENSE) 文件。
 
+本项目使用了以下第三方开源代码（详见 [THIRD_PARTY.md](THIRD_PARTY.md)）：
+
+| 游戏 | 上游项目 | 许可证 |
+|------|----------|--------|
+| Tetris | [taylorconor/tinytetris](https://github.com/taylorconor/tinytetris) | Apache-2.0 |
+| Minesweeper | [joelekstrom/terminal-mines](https://github.com/joelekstrom/terminal-mines) + [libminesweeper](https://github.com/accatyyc/libminesweeper) | MIT |
+| Arcade (Moon Runner) | [benbusby/ncurses-arcade](https://github.com/benbusby/ncurses-arcade) | MIT |
+| Snake | 简化版经典实现 | - |
+
+感谢上述开源作者的优秀工作！
