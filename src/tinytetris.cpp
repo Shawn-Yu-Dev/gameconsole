@@ -1,3 +1,8 @@
+// Based on tinytetris by Conor Taylor
+// https://github.com/taylorconor/tinytetris
+// Licensed under the Apache License, Version 2.0
+// Copyright 2019 Conor Taylor
+
 #include <ctime>
 #include <curses.h>
 #include <stdlib.h>
