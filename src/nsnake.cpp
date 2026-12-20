@@ -1,3 +1,6 @@
+// Simplified classic Snake implementation (common tutorial-style code)
+// Part of the gameconsole project
+
 #include <cstdlib>
 #include <ctime>
 #include <fcntl.h>
